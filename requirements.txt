@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 
 pandas
 numpy
 matplotlib
 seaborn
 jupyter
+=======
+
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+>>>>>>> 12c429ddb2c2921c747a986353f23488e566d51f
